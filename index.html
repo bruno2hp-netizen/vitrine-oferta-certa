@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vitrine Oferta Certa</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f0f0f;
+      color: #fff;
+    }
+
+    header {
+      background: #ffe600;
+      padding: 25px 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    header img {
+      height: 40px;
+      max-width: 100%;
+    }
+
+    header h1 {
+      margin: 10px 0 0;
+      color: #333;
+      font-size: 30px;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .container {
+      width: 95%;
+      max-width: 1250px;
+      margin: auto;
+      padding: 25px 0 40px;
+    }
+
+    .section-title {
+      margin: 35px 0 15px;
+      border-left: 5px solid #ffe600;
+      padding-left: 12px;
+      font-size: 24px;
+      color: #fff;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 20px;
+    }
+
+    .post {
+      background: #1b1b1b;
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.35);
+      transition: 0.25s;
+    }
+
+    .post:hover {
+      transform: translateY(-6px);
+    }
+
+    .post img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      display: block;
+      background: #222;
+    }
+
+    .content {
+      padding: 14px;
+    }
+
+    .content h3 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      line-height: 1.35;
+      min-height: 48px;
+      color: #fff;
+    }
+
+    .preco {
+      color: #00ff88;
+      font-size: 24px;
+      font-weight: bold;
+      margin: 0 0 12px;
+    }
+
+    .botao {
+      display: block;
+      text-align: center;
+      background: #00ff88;
+      color: #000;
+      text-decoration: none;
+      font-weight: bold;
+      padding: 12px;
+      border-radius: 8px;
+      transition: 0.2s;
+    }
+
+    .botao:hover {
+      background: #00d972;
+    }
+
+    footer {
+      text-align: center;
+      color: #aaa;
+      padding: 24px 10px 40px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 24px;
+      }
+
+      .section-title {
+        font-size: 20px;
+      }
+
+      .content h3 {
+        font-size: 16px;
+        min-height: auto;
+      }
+
+      .preco {
+        font-size: 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img src="https://http2.mlstatic.com/frontend-assets/ui-navigation/5.18.9/mercadolibre/logo__large_plus.png" alt="Logo">
+    <h1>Vitrine Oferta Certa</h1>
+    <p>As melhores ofertas selecionadas pra você</p>
+  </header>
+
+  <div class="container">
+
+    <h2 class="section-title">🏠 Casa e Utilidades</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_773496-MLA109372502905_032026-F.webp" alt="Jogo de Panelas">
+        <div class="content">
+          <h3>Jogo de Panelas Essenza Di Cheff 10 Peças</h3>
+          <p class="preco">$214</p>
+          <a href="https://meli.la/1RZzbVq" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_859282-MLA105409191484_012026-F.webp" alt="Cadeira Gamer">
+        <div class="content">
+          <h3>Cadeira Gamer Wells Healer</h3>
+          <p class="preco">$417</p>
+          <a href="https://meli.la/1DZbtKW" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_840765-MLA100039591131_122025-F.webp" alt="Torneira com Filtro">
+        <div class="content">
+          <h3>Torneira Dazie Metais com Filtro Flexível</h3>
+          <p class="preco">$75</p>
+          <a href="https://meli.la/1xJCXjg" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_849809-MLA99911168727_112025-F.webp" alt="Genco Piscina">
+        <div class="content">
+          <h3>Genco 3 em 1 Balde 10kg Para Piscina</h3>
+          <p class="preco">$209</p>
+          <a href="https://meli.la/1KSUySE" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_632697-MLA100063596197_122025-F.webp" alt="Campainha Intelbras">
+        <div class="content">
+          <h3>Campainha Sem Fio Intelbras CIB 101 Preta</h3>
+          <p class="preco">$78</p>
+          <a href="https://meli.la/1UTcFRF" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_788374-MLB89020900321_072025-F.webp" alt="Refletor LED">
+        <div class="content">
+          <h3>Kit 5 Refletor Led 100w Smd Ip66</h3>
+          <p class="preco">$83</p>
+          <a href="https://meli.la/21NYR4F" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_961704-MLA105680743668_012026-F.webp" alt="Relógio de Mesa">
+        <div class="content">
+          <h3>Relógio Digital de Mesa Led com Data</h3>
+          <p class="preco">$34</p>
+          <a href="https://meli.la/1ReaB8s" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_601271-MLA99627337450_122025-F.webp" alt="Medidor PH e Cloro">
+        <div class="content">
+          <h3>Estojo de Teste Medidor PH e Cloro</h3>
+          <p class="preco">$23</p>
+          <a href="https://meli.la/1GkyE2y" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_912654-MLB71781728024_092023-F-kit-c12-utensilios-de-cozinha-silicone-cabo-madeira.webp" alt="Utensílios de Cozinha">
+        <div class="content">
+          <h3>Kit c/12 Utensílios de Cozinha Silicone</h3>
+          <p class="preco">$37</p>
+          <a href="https://meli.la/1jC9qpb" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_631699-MLB84519069067_052025-F-kit-10-organizadores-pote-hermetico-empilhavel-em-acrilico.webp" alt="Potes Herméticos">
+        <div class="content">
+          <h3>Kit 10 Organizadores Pote Hermético</h3>
+          <p class="preco">$102</p>
+          <a href="https://meli.la/1jTNgfQ" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_850383-MLA105470727797_012026-F.webp" alt="Panos de Prato">
+        <div class="content">
+          <h3>Kit 10 Pano de Prato Estampado</h3>
+          <p class="preco">$23</p>
+          <a href="https://meli.la/2KRCvtC" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_975801-MLA110057823255_042026-F.webp" alt="Afiador de Facas">
+        <div class="content">
+          <h3>Afiador e Amolador de Facas 4 em 1</h3>
+          <p class="preco">$19</p>
+          <a href="https://meli.la/1bpnBhR" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_727637-MLA99483178826_112025-F.webp" alt="Mandoline">
+        <div class="content">
+          <h3>Cortador Processador Mandoline 6 em 1</h3>
+          <p class="preco">$108</p>
+          <a href="https://meli.la/2MQrYa6" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">⚡ Eletrônicos e Ferramentas</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_828936-MLB88748640584_082025-F.webp" alt="Projetor">
+        <div class="content">
+          <h3>Projetor Portátil 4k Android 11 Smart Wifi</h3>
+          <p class="preco">$157</p>
+          <a href="https://meli.la/1DstN1K" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_927792-MLB91185357960_092025-F.webp" alt="Câmera de Segurança">
+        <div class="content">
+          <h3>Câmera Segurança Ip Externa Wifi A28</h3>
+          <p class="preco">$105</p>
+          <a href="https://meli.la/2GY1EMj" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_762912-MLA105696431793_012026-F.webp" alt="Controle PS4">
+        <div class="content">
+          <h3>Controle Bluetooth Sem Fio Para Ps4 / PC</h3>
+          <p class="preco">$54</p>
+          <a href="https://meli.la/2yjvnDQ" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_865332-MLA96868279679_102025-F.webp" alt="Parafusadeira">
+        <div class="content">
+          <h3>Parafusadeira/Furadeira 21V Completa</h3>
+          <p class="preco">$170</p>
+          <a href="https://meli.la/21hLna1" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_628501-MLA106425587275_022026-F.webp" alt="Mini Soprador">
+        <div class="content">
+          <h3>Mini Soprador Turbo Sem Fio 130000 RPM</h3>
+          <p class="preco">$53</p>
+          <a href="https://meli.la/2BV9dny" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_702193-MLB95043437621_102025-F.webp" alt="Redmi Buds">
+        <div class="content">
+          <h3>Fone Xiaomi Redmi Buds 6 Play</h3>
+          <p class="preco">$98</p>
+          <a href="https://meli.la/2UEBqn7" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_659629-MLA109901345043_032026-F.webp" alt="Fone Pro 4">
+        <div class="content">
+          <h3>Fone Bluetooth Sem Fio Pro 4</h3>
+          <p class="preco">$24</p>
+          <a href="https://meli.la/27ubXbn" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_837885-MLA100107127151_122025-F.webp" alt="Fone Hardline">
+        <div class="content">
+          <h3>Fone Bluetooth TWS 5.0 Hardline</h3>
+          <p class="preco">$22</p>
+          <a href="https://meli.la/2QSBKhu" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">💄 Beleza e Cuidados Pessoais</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_877904-MLA99432213078_112025-F.webp" alt="Escova Secadora">
+        <div class="content">
+          <h3>Escova Secadora Britânia 4 em 1</h3>
+          <p class="preco">$88</p>
+          <a href="https://meli.la/2ibButt" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_847667-MLA97122485144_112025-F.webp" alt="Body Splash">
+        <div class="content">
+          <h3>Kit Body Splash Masculino</h3>
+          <p class="preco">$84</p>
+          <a href="https://meli.la/2Pcxv6s" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_931553-MLA109742215813_032026-F.webp" alt="Vitamina C Creamy">
+        <div class="content">
+          <h3>Creamy Skincare Vitamina C 30ml</h3>
+          <p class="preco">$98</p>
+          <a href="https://meli.la/18vKniv" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_707547-MLA102298675791_122025-F.webp" alt="Nivea Uniformizador">
+        <div class="content">
+          <h3>NIVEA Creme Facial Uniformizador 7 em 1</h3>
+          <p class="preco">$27</p>
+          <a href="https://meli.la/1L3bhh7" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_846879-MLA104791629956_012026-F.webp" alt="Nivea Hidratante">
+        <div class="content">
+          <h3>NIVEA Creme Hidratante Lata 145g</h3>
+          <p class="preco">$31</p>
+          <a href="https://meli.la/34dNMui" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">🏋️ Fitness e Saúde</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_662415-MLA97812910758_112025-F.webp" alt="Creatina">
+        <div class="content">
+          <h3>Creatina Monohidratada 250g Growth</h3>
+          <p class="preco">$39</p>
+          <a href="https://meli.la/1HitRyB" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_860621-MLA98512896914_112025-F.webp" alt="Massageador">
+        <div class="content">
+          <h3>Massageador Pistola Elétrica Profissional</h3>
+          <p class="preco">$36</p>
+          <a href="https://meli.la/2CcwkDR" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_926889-MLA99570923936_122025-F.webp" alt="Whey Protein">
+        <div class="content">
+          <h3>Whey Protein 1kg Dark Lab</h3>
+          <p class="preco">$129</p>
+          <a href="https://meli.la/1VgPMjG" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_806740-MLA99938937791_112025-F.webp" alt="YoPro Bar">
+        <div class="content">
+          <h3>YoPro Bar 55g Display com 12 Unidades</h3>
+          <p class="preco">$107</p>
+          <a href="https://meli.la/1JoCWEe" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">👔 Roupas Masculinas</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_626928-MLB82004918446_022025-F-kit-4-camiseta-dry-fit-sandrini-masculina-academia-caminhada.webp" alt="Camisetas Dry Fit">
+        <div class="content">
+          <h3>Kit 4 Camiseta Dry-Fit Sandrini Masculina</h3>
+          <p class="preco">$59</p>
+          <a href="https://meli.la/1WrJsHt" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_702013-MLB95486335245_102025-F-camisa-gola-polo-masculina-pique-premium-algodo-confortavel.webp" alt="Camisa Polo">
+        <div class="content">
+          <h3>Camisa Gola Polo Masculina Premium</h3>
+          <p class="preco">$35</p>
+          <a href="https://meli.la/2Jd3qNt" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_611997-MLB91230733027_082025-F-kit3-short-futebol-bermuda-esporte-masculina-treino-academia.webp" alt="Short Masculino">
+        <div class="content">
+          <h3>Kit3 Short Futebol Masculino</h3>
+          <p class="preco">$74</p>
+          <a href="https://meli.la/2aVPkCf" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_942962-MLB90363960505_082025-F-kit-2-camiseta-americana-canelada-ribana-algodo-justa-slim.webp" alt="Camisetas Slim">
+        <div class="content">
+          <h3>Kit 2 Camiseta Americana Canelada Slim</h3>
+          <p class="preco">$49</p>
+          <a href="https://meli.la/1SSvLzZ" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_749887-MLB93844774361_092025-F-camisa-termica-voker-segunda-pele-proteco-solar-uv-dry-fit.webp" alt="Camisa Térmica">
+        <div class="content">
+          <h3>Camisa Térmica Voker Segunda Pele UV</h3>
+          <p class="preco">$36</p>
+          <a href="https://meli.la/16gAJdC" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_925439-MLB95522562902_102025-F-calca-masculina-sarja-premium-esporte-fino-bolso-faca-lycra.webp" alt="Calça Sarja">
+        <div class="content">
+          <h3>Calça Masculina Sarja Premium Esporte Fino</h3>
+          <p class="preco">$69</p>
+          <a href="https://meli.la/1GxDnVj" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_996599-MLB88495135003_072025-F-calca-jeans-masculina-tradicional-corte-reto.webp" alt="Calça Jeans Masculina">
+        <div class="content">
+          <h3>Calça Jeans Masculina Tradicional Corte Reto</h3>
+          <p class="preco">$59</p>
+          <a href="https://meli.la/1cmSpLe" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_875756-MLB91240836518_092025-F-kit-4-calcas-jeans-masculina-tradicional-atacado-reforcada.webp" alt="Kit Calças Jeans">
+        <div class="content">
+          <h3>Kit 4 Calças Jeans Masculina Tradicional</h3>
+          <p class="preco">$176</p>
+          <a href="https://meli.la/1HsQhk6" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">👗 Roupas Femininas</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_694011-MLB95881582766_102025-F-calca-legging-fitness-zero-transparncia-cintura-alta-koenig.webp" alt="Legging">
+        <div class="content">
+          <h3>Calça Legging Fitness Zero Transparência</h3>
+          <p class="preco">$29</p>
+          <a href="https://meli.la/1W6E5ER" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_615145-MLB90274630198_082025-F-short-duplo-compreenso-fitness-bermuda-academia-feminino.webp" alt="Short Feminino">
+        <div class="content">
+          <h3>Short Duplo Compressão Fitness Feminino</h3>
+          <p class="preco">$36</p>
+          <a href="https://meli.la/2rdGnwP" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_744929-MLB92871606760_092025-F-kit-3-calca-feminina-jeans-flare-levanta-bumbum-cintura-alta.webp" alt="Jeans Flare">
+        <div class="content">
+          <h3>Kit 3 Calça Feminina Jeans Flare</h3>
+          <p class="preco">$150</p>
+          <a href="https://meli.la/1WS532G" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_843124-MLB93304054552_092025-F-vestido-longo-casual-festa-alca-grossa-fenda-moda-elegante.webp" alt="Vestido Longo">
+        <div class="content">
+          <h3>Vestido Longo Casual Festa Alça Grossa</h3>
+          <p class="preco">$38</p>
+          <a href="https://meli.la/2da7jVS" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_826166-MLB95492816246_102025-F.webp" alt="Wide Leg">
+        <div class="content">
+          <h3>Calça Jeans Wide Leg Feminina</h3>
+          <p class="preco">$59</p>
+          <a href="https://meli.la/2xsiqUa" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_989893-MLB95528240764_102025-F-calca-cargo-grafite-cinza-jeans-feminina-wide-leg-34-ao-44.webp" alt="Calça Cargo">
+        <div class="content">
+          <h3>Calça Cargo Grafite Jeans Feminina</h3>
+          <p class="preco">$69</p>
+          <a href="https://meli.la/2P2Gam2" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_626219-MLB82703889367_022025-F-saia-cargo-feminina-cintura-alta-com-lycra-levanta-bumbum.webp" alt="Saia Cargo">
+        <div class="content">
+          <h3>Saia Cargo Feminina Cintura Alta Com Lycra</h3>
+          <p class="preco">$43</p>
+          <a href="https://meli.la/1HSXq4y" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_764460-MLB105826410354_022026-F-vestido-longo-feminino-casual-lastex-alcinha-fenda-barato.webp" alt="Vestido Lastex">
+        <div class="content">
+          <h3>Vestido Longo Feminino Casual Lastex</h3>
+          <p class="preco">$41</p>
+          <a href="https://meli.la/1BqHY7c" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">👶 Infantil</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_732414-MLB86474429728_062025-F-kit-10-pecas-de-roupa-conjunto-infantil-menino-dia-a-dia.webp" alt="Roupa Infantil Menino">
+        <div class="content">
+          <h3>Kit 10 Peças Roupa Infantil Menino</h3>
+          <p class="preco">$69</p>
+          <a href="https://meli.la/2pZRW5J" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_794276-MLB90762859475_082025-F-kit-6-pecas-menina-roupa-infantil-shorts-vero.webp" alt="Roupa Infantil Menina">
+        <div class="content">
+          <h3>Kit 6 Peças Menina Roupa Infantil Shorts</h3>
+          <p class="preco">$48</p>
+          <a href="https://meli.la/1h9rAZC" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_668333-MLB78794222068_092024-F-roupo-infantil-microfibra-de-banho-menino-menina-estampado.webp" alt="Roupão Infantil">
+        <div class="content">
+          <h3>Roupão Infantil Microfibra de Banho</h3>
+          <p class="preco">$56</p>
+          <a href="https://meli.la/2n23LBT" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_770327-MLB82991083587_032025-F-kit-6-pecas-moletom-menino-infantil-inverno-atacado-barato.webp" alt="Moletom Infantil">
+        <div class="content">
+          <h3>Kit 6 Peças Moletom Menino Infantil</h3>
+          <p class="preco">$74</p>
+          <a href="https://meli.la/2ZKXWss" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+    <h2 class="section-title">🧥 Calçados e Proteção</h2>
+    <div class="grid">
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_955902-MLB96874123194_112025-F-capa-de-chuva-moto-pioneira-impermeavel-pvc-motoqueiro-frio.webp" alt="Capa de Chuva">
+        <div class="content">
+          <h3>Capa De Chuva Moto Pioneira Impermeável</h3>
+          <p class="preco">$89</p>
+          <a href="https://meli.la/12pRjJe" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_971972-MLB78033748235_072024-F-bota-de-borracha-galocha-impermeavel-sete-leguas-motoboy-pvc.webp" alt="Bota Galocha">
+        <div class="content">
+          <h3>Bota De Borracha Galocha Impermeável</h3>
+          <p class="preco">$48</p>
+          <a href="https://meli.la/1Eku25w" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_942843-MLB109872097147_032026-F-tnis-kappa-pulse-unissex-academia-caminhada.webp" alt="Tênis Kappa">
+        <div class="content">
+          <h3>Tênis Kappa Pulse Unissex</h3>
+          <p class="preco">$132</p>
+          <a href="https://meli.la/1q4xWQs" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_707306-MLB97230507297_112025-F-tenis-feminino-casual-leve-retr-classico-moda-confortavel.webp" alt="Tênis Feminino Casual">
+        <div class="content">
+          <h3>Tênis Feminino Casual Leve Retrô</h3>
+          <p class="preco">$57</p>
+          <a href="https://meli.la/2LBbfJM" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_780705-MLB100878942159_122025-F-tnis-nike-revolution-8-masculino.webp" alt="Nike Revolution 8">
+        <div class="content">
+          <h3>Tênis Nike Revolution 8 Masculino</h3>
+          <p class="preco">$319</p>
+          <a href="https://meli.la/1ZsH3VS" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_698390-MLB88632327750_072025-F-tnis-ortopedico-feminino-academia-casual-running-corrida.webp" alt="Tênis Ortopédico">
+        <div class="content">
+          <h3>Tênis Ortopédico Feminino Academia</h3>
+          <p class="preco">$69</p>
+          <a href="https://meli.la/1KqyCAa" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+      <div class="post">
+        <img src="https://http2.mlstatic.com/D_NQ_NP_2X_714625-MLB108571088244_032026-F-tnis-esportivo-it-shoes-amortecedor-gel-conforto-masculino.webp" alt="Tênis It Shoes">
+        <div class="content">
+          <h3>Tênis Esportivo It Shoes Gel Masculino</h3>
+          <p class="preco">$94</p>
+          <a href="https://meli.la/1CGCSTY" class="botao" target="_blank">Comprar</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+    <p>© 2026 - Vitrine Oferta Certa</p>
+  </footer>
+
+</body>
+</html>
